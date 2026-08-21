@@ -1,7 +1,7 @@
 ## Where my 2026 work lives
 
-Most of my code this year is on my work account â **[@ZachM-Cimento](https://github.com/ZachM-Cimento)**
-(Cimento AI, JanâAug 2026): 920 contributions and 197 merged pull requests across 8 repositories.
+Most of my code this year is on my work account **[@ZachM-Cimento](https://github.com/ZachM-Cimento)**
+(Cimento AI, Jan - Aug 2026): 920 contributions and 197 merged pull requests across 8 repositories.
 Those repos are private, so the activity there is anonymized.
 
 <a href="https://github.com/ZachM-Cimento">
